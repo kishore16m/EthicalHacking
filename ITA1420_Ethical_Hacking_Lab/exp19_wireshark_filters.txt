@@ -1,0 +1,9 @@
+# Experiment 19: Wireshark Sniffer for Network Traffic and Analysis
+# Aim: Capture and analyse live network traffic using Wireshark.
+
+# 1. Capture filter (apply BEFORE starting capture on interface, e.g., eth0):
+tcp port 80
+
+# 2. Display filters (apply AFTER capturing packets):
+http
+ip.addr == 192.168.1.10

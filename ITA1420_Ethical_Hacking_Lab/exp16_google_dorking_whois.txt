@@ -1,0 +1,11 @@
+# Experiment 16: Reconnaissance Using Google and Who.is
+# Aim: Perform passive reconnaissance on a target domain using Google search operators and Who.is.
+
+# Google Dorks:
+site:example.com filetype:pdf
+site:example.com inurl:login
+intitle:"index of" site:example.com
+
+# Who.is Lookup:
+# Open a browser and navigate to: https://who.is
+# Search for: example.com
